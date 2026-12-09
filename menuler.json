@@ -1,6 +1,860 @@
 {
  "days": [
   {
+   "date": "2026-12-09",
+   "groups": [
+    [
+     {
+      "tr": "Tereyağlı Mercimek Çorbası",
+      "en": "Lentil Soup with Butter"
+     }
+    ],
+    [
+     {
+      "tr": "Izgara Tavuk Kalça",
+      "en": "Grilled Chicken Thigh",
+      "sub_tr": "Mantarlı Arpa Şehriye Pilavı ve Çoban Salata",
+      "sub_en": "Orzo Pilaf with Mushrooms & Shepherd's Salad"
+     }
+    ],
+    [
+     {
+      "tr": "Mor Lahana Yoğurtlama",
+      "en": "Red Cabbage in Yoghurt"
+     },
+     {
+      "tr": "Zeytinyağlı Portakallı Pancar Salata",
+      "en": "Beetroot Salad with Orange in Olive Oil"
+     },
+     {
+      "tr": "Mercimek Köftesi",
+      "en": "Lentil Köfte"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "groups": [
+    [
+     {
+      "tr": "Tereyağlı Mercimek Çorbası",
+      "en": "Lentil Soup with Butter"
+     }
+    ],
+    [
+     {
+      "tr": "Pideli Çökertme Kebabı",
+      "en": "Çökertme Kebab on Pide"
+     }
+    ],
+    [
+     {
+      "tr": "Mor Lahana Yoğurtlama",
+      "en": "Red Cabbage in Yoghurt"
+     },
+     {
+      "tr": "Zeytinyağlı Portakallı Pancar Salata",
+      "en": "Beetroot Salad with Orange in Olive Oil"
+     },
+     {
+      "tr": "Mercimek Köftesi",
+      "en": "Lentil Köfte"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "groups": [
+    [
+     {
+      "tr": "Terbiyeli Tavuk Çorbası",
+      "en": "Chicken Soup with Egg-Lemon"
+     }
+    ],
+    [
+     {
+      "tr": "Kadınbudu Köfte",
+      "en": "Kadınbudu Köfte",
+      "sub_tr": "Patates Püresi ve Salata",
+      "sub_en": "Mashed Potatoes & Salad"
+     }
+    ],
+    [
+     {
+      "tr": "Mor Lahana Yoğurtlama",
+      "en": "Red Cabbage in Yoghurt"
+     },
+     {
+      "tr": "Peynirli Mücver",
+      "en": "Courgette Fritters with Cheese"
+     },
+     {
+      "tr": "Mercimek Köftesi",
+      "en": "Lentil Köfte"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "groups": [
+    [
+     {
+      "tr": "Yayla Çorbası",
+      "en": "Yayla Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Sebzeli Beşamel Soslu Tavuk",
+      "en": "Chicken & Vegetables in Béchamel",
+      "sub_tr": "Yeşil Salata",
+      "sub_en": "Green Salad"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Beyaz Peynirli Mücver",
+      "en": "Courgette Fritters with White Cheese"
+     },
+     {
+      "tr": "Köz Kapya Yoğurtlama",
+      "en": "Roasted Red Peppers in Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "groups": [
+    [
+     {
+      "tr": "Yayla Çorbası",
+      "en": "Yayla Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Patates Oturtma",
+      "en": "Potato & Minced Meat Bake",
+      "sub_tr": "Fesleğen Soslu Makarna ve Yoğurt",
+      "sub_en": "Pasta in Basil Sauce & Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Portakallı Kereviz",
+      "en": "Celeriac with Orange"
+     },
+     {
+      "tr": "Zeytinyağlı Barbunya",
+      "en": "Borlotti Beans in Olive Oil"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "groups": [
+    [
+     {
+      "tr": "Buğdaylı Mantar Çorbası",
+      "en": "Mushroom & Wheat Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Sebzeli Sulu Köfte",
+      "en": "Köfte in Broth with Vegetables",
+      "sub_tr": "Pirinç Pilavı",
+      "sub_en": "Rice Pilaf"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Portakallı Kereviz",
+      "en": "Celeriac with Orange"
+     },
+     {
+      "tr": "Barbunya",
+      "en": "Borlotti Beans"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "groups": [
+    [
+     {
+      "tr": "Fırınlanmış Sarımsaklı Domates Çorbası",
+      "en": "Roasted Tomato & Garlic Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Etli Yaprak Sarma",
+      "en": "Stuffed Vine Leaves with Meat",
+      "sub_tr": "Domates Soslu Makarna ve Yoğurt",
+      "sub_en": "Pasta in Tomato Sauce & Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Mantar Kavurma",
+      "en": "Sautéed Mushrooms"
+     },
+     {
+      "tr": "Barbunya",
+      "en": "Borlotti Beans"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "groups": [
+    [
+     {
+      "tr": "Fırınlanmış Sarımsaklı Domates Çorbası",
+      "en": "Roasted Tomato & Garlic Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Taze Baharatlı Tavuk",
+      "en": "Chicken with Fresh Herbs",
+      "sub_tr": "Cevizli Dereotlu Erişte",
+      "sub_en": "Noodles with Walnut & Dill"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Köz Biberli Pancar",
+      "en": "Beetroot with Roasted Peppers"
+     },
+     {
+      "tr": "Narlı Brokoli Tabule",
+      "en": "Broccoli Tabbouleh with Pomegranate"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "groups": [
+    [
+     {
+      "tr": "Erişteli Yeşil Mercimek Çorbası",
+      "en": "Green Lentil Soup with Noodles"
+     }
+    ],
+    [
+     {
+      "tr": "Güveçte Tas Kebabı",
+      "en": "Clay-pot Tas Kebab",
+      "sub_tr": "Pirinç Pilavı",
+      "sub_en": "Rice Pilaf"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Köz Biberli Pancar",
+      "en": "Beetroot with Roasted Peppers in Olive Oil"
+     },
+     {
+      "tr": "Yoğurtlu Mor Havuç",
+      "en": "Purple Carrots with Yoghurt"
+     },
+     {
+      "tr": "Narlı Brokoli Tabule",
+      "en": "Broccoli Tabbouleh with Pomegranate"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "groups": [
+    [
+     {
+      "tr": "Şehriyeli Havuç Çorbası",
+      "en": "Carrot Soup with Orzo"
+     }
+    ],
+    [
+     {
+      "tr": "Et Tantuni",
+      "en": "Beef Tantuni"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Biber Pancar",
+      "en": "Beetroot & Pepper in Olive Oil"
+     },
+     {
+      "tr": "Zeytinyağlı Brüksel Lahanası",
+      "en": "Brussels Sprouts in Olive Oil"
+     },
+     {
+      "tr": "Portakallı Bezelye",
+      "en": "Peas with Orange"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "groups": [
+    [
+     {
+      "tr": "Urla Köy Tarhanası",
+      "en": "Urla Village Tarhana"
+     }
+    ],
+    [
+     {
+      "tr": "Karnıyarık",
+      "en": "Karnıyarık (Stuffed Aubergine)",
+      "sub_tr": "Şehriyeli Pirinç Pilavı ve Cacık",
+      "sub_en": "Rice Pilaf with Orzo & Cacık"
+     }
+    ],
+    [
+     {
+      "tr": "Yeşil Elmalı Kereviz Yoğurtlaması",
+      "en": "Celeriac & Green Apple in Yoghurt"
+     },
+     {
+      "tr": "Zeytinyağlı Brüksel Lahanası",
+      "en": "Brussels Sprouts in Olive Oil"
+     },
+     {
+      "tr": "Portakallı Bezelye",
+      "en": "Peas with Orange"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "groups": [
+    [
+     {
+      "tr": "Urla Köy Tarhanası",
+      "en": "Urla Village Tarhana"
+     }
+    ],
+    [
+     {
+      "tr": "Tavuk Külbastı",
+      "en": "Grilled Chicken Escalope",
+      "sub_tr": "Şehriyeli Pirinç Pilavı",
+      "sub_en": "Rice Pilaf with Orzo"
+     }
+    ],
+    [
+     {
+      "tr": "Yeşil Elmalı Kereviz Yoğurtlaması",
+      "en": "Celeriac & Green Apple in Yoghurt"
+     },
+     {
+      "tr": "Zeytinyağlı Brüksel Lahanası",
+      "en": "Brussels Sprouts in Olive Oil"
+     },
+     {
+      "tr": "Zeytinyağlı Biber ve Patlıcan Dolması",
+      "en": "Stuffed Peppers & Aubergines in Olive Oil"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "groups": [
+    [
+     {
+      "tr": "Mercimek Çorbası",
+      "en": "Lentil Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Kıymalı Ispanak",
+      "en": "Spinach with Minced Meat",
+      "sub_tr": "Peynirli Makarna, Yoğurt",
+      "sub_en": "Pasta with Cheese, Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Pırasa",
+      "en": "Leeks in Olive Oil"
+     },
+     {
+      "tr": "Zeytinyağlı Brüksel Lahanası",
+      "en": "Brussels Sprouts in Olive Oil"
+     },
+     {
+      "tr": "Acılı Biber Dolması",
+      "en": "Spicy Stuffed Peppers"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "groups": [
+    [
+     {
+      "tr": "Naneli Tereyağlı Mercimek Çorbası",
+      "en": "Lentil Soup with Mint Butter"
+     }
+    ],
+    [
+     {
+      "tr": "Güveçte Etli Kuru Fasulye",
+      "en": "Clay-pot White Beans with Meat",
+      "sub_tr": "Pirinç Pilavı ve Turşu",
+      "sub_en": "Rice Pilaf & Pickles"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Portakallı Pırasa",
+      "en": "Leeks with Orange in Olive Oil"
+     },
+     {
+      "tr": "Narlı Pancar Salata",
+      "en": "Beetroot Salad with Pomegranate"
+     },
+     {
+      "tr": "Acı Kuru Biber Dolma",
+      "en": "Stuffed Dried Hot Peppers"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "groups": [
+    [
+     {
+      "tr": "Sebzeli Tavuk Çorbası",
+      "en": "Chicken & Vegetable Soup"
+     }
+    ],
+    [
+     {
+      "tr": "İzmir Köfte",
+      "en": "İzmir Köfte",
+      "sub_tr": "Pirinç Pilavı",
+      "sub_en": "Rice Pilaf"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Portakallı Pırasa",
+      "en": "Leeks with Orange in Olive Oil"
+     },
+     {
+      "tr": "Narlı Pancar Salata",
+      "en": "Beetroot Salad with Pomegranate"
+     },
+     {
+      "tr": "Acı Kuru Biber Dolma",
+      "en": "Stuffed Dried Hot Peppers"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "groups": [
+    [
+     {
+      "tr": "Domates Çorbası",
+      "en": "Tomato Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Teriyaki Soslu Tavuk",
+      "en": "Teriyaki Chicken",
+      "sub_tr": "Sebzeli Makarna",
+      "sub_en": "Pasta with Vegetables"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Taze Fasulye",
+      "en": "Green Beans in Olive Oil"
+     },
+     {
+      "tr": "Narlı Pancar Salata",
+      "en": "Beetroot Salad with Pomegranate"
+     },
+     {
+      "tr": "Biberli Havuç Yoğurtlama",
+      "en": "Carrot & Pepper in Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "groups": [
+    [
+     {
+      "tr": "Domates Çorbası",
+      "en": "Tomato Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Yaprak Ciğer",
+      "en": "Pan-fried Liver",
+      "sub_tr": "Mısırlı Dereotlu Pilav",
+      "sub_en": "Rice Pilaf with Corn & Dill"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Taze Fasulye",
+      "en": "Green Beans in Olive Oil"
+     },
+     {
+      "tr": "Nohut Salata",
+      "en": "Chickpea Salad"
+     },
+     {
+      "tr": "Zeytinyağlı Brokoli Yoğurtlama",
+      "en": "Broccoli in Yoghurt with Olive Oil"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "groups": [
+    [
+     {
+      "tr": "Buğdaylı Mantar Çorbası",
+      "en": "Mushroom & Wheat Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Etli Kuru Patlıcan ve Biber Dolma",
+      "en": "Dried Aubergine & Pepper Dolma with Meat",
+      "sub_tr": "Sade Makarna, Yoğurt",
+      "sub_en": "Plain Pasta, Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Nohut Salata",
+      "en": "Chickpea Salad"
+     },
+     {
+      "tr": "Zeytinyağlı Brokoli Yoğurtlama",
+      "en": "Broccoli in Yoghurt with Olive Oil"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "groups": [
+    [
+     {
+      "tr": "Buğdaylı Mantar Çorbası",
+      "en": "Mushroom & Wheat Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Tavuk Pirzola",
+      "en": "Chicken Chops",
+      "sub_tr": "Meyhane Pilavı, Kaşık Salata",
+      "sub_en": "Meyhane Pilaf, Spoon Salad"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Nohut Salata",
+      "en": "Chickpea Salad"
+     },
+     {
+      "tr": "Zeytinyağlı Brokoli Yoğurtlama",
+      "en": "Broccoli in Yoghurt with Olive Oil"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "groups": [
+    [
+     {
+      "tr": "Sebzeli Mercimek Çorbası",
+      "en": "Lentil & Vegetable Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Etli Nohut",
+      "en": "Chickpeas with Meat",
+      "sub_tr": "Şehriyeli Pirinç Pilavı, Turşu",
+      "sub_en": "Rice Pilaf with Orzo, Pickles"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Fırınlanmış Havuç Tarator",
+      "en": "Roasted Carrot Tarator"
+     },
+     {
+      "tr": "Portakallı Kereviz",
+      "en": "Celeriac with Orange"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "groups": [
+    [
+     {
+      "tr": "Urla Köy Tarhanası",
+      "en": "Urla Village Tarhana"
+     }
+    ],
+    [
+     {
+      "tr": "Terbiyeli Ekşili Köfte",
+      "en": "Köfte in Egg-Lemon Sauce",
+      "sub_tr": "Pirinç Pilavı",
+      "sub_en": "Rice Pilaf"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Fırınlanmış Havuç Tarator",
+      "en": "Roasted Carrot Tarator"
+     },
+     {
+      "tr": "Kuru Domatesli Mantar",
+      "en": "Mushrooms with Sun-dried Tomato"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "groups": [
+    [
+     {
+      "tr": "Sebzeli Bal Kabağı Çorbası",
+      "en": "Pumpkin & Vegetable Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Mantarlı Tavuk Yahni",
+      "en": "Chicken & Mushroom Stew",
+      "sub_tr": "Pirinç Pilavı",
+      "sub_en": "Rice Pilaf"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarma",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Bademli Pancar Yoğurtlama",
+      "en": "Beetroot in Yoghurt with Almonds"
+     },
+     {
+      "tr": "Kuru Domatesli Mantar",
+      "en": "Mushrooms with Sun-dried Tomato"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-11-13",
    "groups": [
     [
