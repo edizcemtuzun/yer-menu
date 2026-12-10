@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-10",
+   "groups": [
+    [
+     {
+      "tr": "Tarhana Çorbası",
+      "en": "Tarhana Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Kıymalı Ispanak",
+      "en": "Spinach with Minced Meat",
+      "sub_tr": "Sade Makarna, Yoğurt",
+      "sub_en": "Plain Pasta, Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Mercimek Köftesi",
+      "en": "Lentil Köfte"
+     },
+     {
+      "tr": "Yoğurtlanmış Mor Lahana",
+      "en": "Red Cabbage in Yoghurt"
+     },
+     {
+      "tr": "Yoğurtlanmış Yeşil Elmalı Kereviz",
+      "en": "Celeriac & Green Apple in Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-09",
    "groups": [
     [
