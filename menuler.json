@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "groups": [
+    [
+     {
+      "tr": "Sütlü Brokoli Çorbası",
+      "en": "Creamy Broccoli Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Terbiyeli Etli Kereviz",
+      "en": "Celeriac with Meat in Egg-Lemon Sauce",
+      "sub_tr": "Şehriyeli Bulgur Pilavı",
+      "sub_en": "Bulgur Pilaf with Orzo"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Portakallı Karnabahar",
+      "en": "Cauliflower with Orange in Olive Oil"
+     },
+     {
+      "tr": "Pancar Humus",
+      "en": "Beetroot Hummus"
+     },
+     {
+      "tr": "Bademli Kereviz Yoğurtlama",
+      "en": "Celeriac in Yoghurt with Almonds"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-10",
    "groups": [
     [
