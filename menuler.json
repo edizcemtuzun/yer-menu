@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "groups": [
+    [
+     {
+      "tr": "Tarhana Çorbası",
+      "en": "Tarhana Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Tavuk Haşlama",
+      "en": "Poached Chicken",
+      "sub_tr": "Pirinç Pilavı",
+      "sub_en": "Rice Pilaf"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Portakallı Karnabahar",
+      "en": "Cauliflower with Orange in Olive Oil"
+     },
+     {
+      "tr": "Pancar Humus",
+      "en": "Beetroot Hummus"
+     },
+     {
+      "tr": "Bademli Kereviz Yoğurtlama",
+      "en": "Celeriac in Yoghurt with Almonds"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-11",
    "groups": [
     [
