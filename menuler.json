@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-15",
+   "groups": [
+    [
+     {
+      "tr": "Sebzeli Mercimek Çorbası",
+      "en": "Lentil & Vegetable Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Etli Kuru Fasulye",
+      "en": "White Beans with Meat",
+      "sub_tr": "Şehriyeli Pirinç Pilavı ve Turşu",
+      "sub_en": "Rice Pilaf with Orzo & Pickles"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Lahana Sarması",
+      "en": "Stuffed Cabbage Rolls in Olive Oil"
+     },
+     {
+      "tr": "Cevizli Köz Biberli Patlıcan",
+      "en": "Roasted Aubergine & Peppers with Walnuts"
+     },
+     {
+      "tr": "Brokoli Yoğurtlama",
+      "en": "Broccoli in Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-14",
    "groups": [
     [
