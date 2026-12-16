@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "groups": [
+    [
+     {
+      "tr": "Buğdaylı Mantar Çorbası",
+      "en": "Mushroom & Wheat Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Etli Lahana Sarması",
+      "en": "Stuffed Cabbage Rolls with Meat",
+      "sub_tr": "Domatesli Makarna ve Yoğurt",
+      "sub_en": "Pasta in Tomato Sauce & Yoghurt"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Yaprak Sarması",
+      "en": "Vine Leaves in Olive Oil"
+     },
+     {
+      "tr": "Portakallı Kereviz",
+      "en": "Celeriac with Orange"
+     },
+     {
+      "tr": "Mantar Pilaki",
+      "en": "Mushroom Pilaki"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-15",
    "groups": [
     [
