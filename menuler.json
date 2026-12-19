@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-19",
+   "groups": [
+    [
+     {
+      "tr": "Şehriyeli Tavuk Çorbası",
+      "en": "Chicken Soup with Vermicelli"
+     }
+    ],
+    [
+     {
+      "tr": "Patlıcan Musakka",
+      "en": "Eggplant Moussaka",
+      "sub_tr": "Yeşil Mercimekli Bulgur Pilavı ve Cacık",
+      "sub_en": "Bulgur Pilaf with Green Lentils and Cacık"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Portakallı Kereviz",
+      "en": "Celeriac with Orange in Olive Oil"
+     },
+     {
+      "tr": "Kuru Domatesli Mantar Kavurma",
+      "en": "Sautéed Mushrooms with Sun-Dried Tomatoes"
+     },
+     {
+      "tr": "Mısırlı Pancar Salatası",
+      "en": "Beetroot and Corn Salad"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-18",
    "groups": [
     [
