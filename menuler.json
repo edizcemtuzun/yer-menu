@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-21",
+   "groups": [
+    [
+     {
+      "tr": "Tarhana Çorbası",
+      "en": "Tarhana Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Orman Kebabı",
+      "en": "Forest Kebab (Lamb and Vegetable Stew)",
+      "sub_tr": "Pirinç Pilavı",
+      "sub_en": "Rice Pilaf"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Portakallı Pırasa",
+      "en": "Leeks with Orange in Olive Oil"
+     },
+     {
+      "tr": "Köz Kapyalı Kavurma",
+      "en": "Sautéed Roasted Red Peppers"
+     },
+     {
+      "tr": "Brüksel Lahanası Yoğurtlama",
+      "en": "Brussels Sprouts with Yogurt"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-19",
    "groups": [
     [
