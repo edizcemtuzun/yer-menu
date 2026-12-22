@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-22",
+   "groups": [
+    [
+     {
+      "tr": "Tereyağlı Mercimek Çorbası",
+      "en": "Lentil Soup with Butter"
+     }
+    ],
+    [
+     {
+      "tr": "Tavuk Pirzola",
+      "en": "Chicken Chops",
+      "sub_tr": "Meyhane Pilavı ve Kaşık Salata",
+      "sub_en": "Meyhane-Style Bulgur Pilaf and Finely Chopped Salad"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Portakallı Pırasa",
+      "en": "Leeks with Orange in Olive Oil"
+     },
+     {
+      "tr": "Pancar Tarator",
+      "en": "Beetroot Tarator"
+     },
+     {
+      "tr": "Köz Biberli Nohut",
+      "en": "Chickpeas with Roasted Peppers"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-21",
    "groups": [
     [
