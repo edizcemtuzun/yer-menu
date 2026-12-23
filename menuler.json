@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "groups": [
+    [
+     {
+      "tr": "Tereyağlı Mercimek Çorbası",
+      "en": "Lentil Soup with Butter"
+     }
+    ],
+    [
+     {
+      "tr": "Sulu Köfte",
+      "en": "Meatballs in Broth",
+      "sub_tr": "Pirinç Pilavı",
+      "sub_en": "Rice Pilaf"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Barbunya Pilaki",
+      "en": "Borlotti Bean Pilaki in Olive Oil"
+     },
+     {
+      "tr": "Pancar Tarator",
+      "en": "Beetroot Tarator"
+     },
+     {
+      "tr": "Köz Biberli Nohut",
+      "en": "Chickpeas with Roasted Peppers"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-22",
    "groups": [
     [
