@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "groups": [
+    [
+     {
+      "tr": "Şehriyeli Tavuk Çorbası",
+      "en": "Chicken Soup with Vermicelli"
+     }
+    ],
+    [
+     {
+      "tr": "Kıymalı Karnabahar",
+      "en": "Cauliflower with Minced Meat",
+      "sub_tr": "Tulum Peynirli Makarna ve Yoğurt",
+      "sub_en": "Pasta with Tulum Cheese and Yogurt"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Narlı Brokoli",
+      "en": "Broccoli with Pomegranate in Olive Oil"
+     },
+     {
+      "tr": "Pancar Tarator",
+      "en": "Beetroot Tarator"
+     },
+     {
+      "tr": "Barbunya Pilaki",
+      "en": "Borlotti Bean Pilaki"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-23",
    "groups": [
     [
