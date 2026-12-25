@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "groups": [
+    [
+     {
+      "tr": "Fırınlanmış Domates Çorbası",
+      "en": "Roasted Tomato Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Etli Kış Güveci",
+      "en": "Winter Stew with Meat",
+      "sub_tr": "Pirinç Pilavı",
+      "sub_en": "Rice Pilaf"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Narlı Brokoli Salatası",
+      "en": "Broccoli Salad with Pomegranate in Olive Oil"
+     },
+     {
+      "tr": "Pancar Yoğurtlama",
+      "en": "Beetroot with Yogurt"
+     },
+     {
+      "tr": "Barbunya Pilaki",
+      "en": "Borlotti Bean Pilaki"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-24",
    "groups": [
     [
