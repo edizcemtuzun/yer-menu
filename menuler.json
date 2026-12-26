@@ -1,6 +1,45 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "groups": [
+    [
+     {
+      "tr": "Fırınlanmış Domates Çorbası",
+      "en": "Roasted Tomato Soup"
+     }
+    ],
+    [
+     {
+      "tr": "Cheddar Soslu Sebzeli Tavuk",
+      "en": "Chicken and Vegetables in Cheddar Sauce",
+      "sub_tr": "Patates Püresi",
+      "sub_en": "Mashed Potatoes"
+     }
+    ],
+    [
+     {
+      "tr": "Zeytinyağlı Kereviz",
+      "en": "Celeriac in Olive Oil"
+     },
+     {
+      "tr": "Narlı Brokoli Salatası",
+      "en": "Broccoli Salad with Pomegranate"
+     },
+     {
+      "tr": "Barbunya Pilaki",
+      "en": "Borlotti Bean Pilaki"
+     }
+    ],
+    [
+     {
+      "tr": "Yer Profiterol",
+      "en": "Yer Profiteroles"
+     }
+    ]
+   ]
+  },
+  {
    "date": "2026-12-25",
    "groups": [
     [
